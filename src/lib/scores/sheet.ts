@@ -16,8 +16,12 @@ import type {
 // UrlFetchApp quota) — swap this if that copy's quota ever runs dry and a
 // fresher copy takes over. (Swapped 2026-10-18: the previous copy's quota
 // ran dry, surfacing as "403 Forbidden" sync errors in the app; verified
-// this fresh copy shares the same gid and column layout before swapping.)
-const SHEET_ID = "15a-0WlNe52Y0-NyL3rDymuSbwt7Qz4XZYRcaht-2Ox0";
+// this fresh copy shares the same gid and column layout before swapping.
+// Swapped again 2026-11-29: that copy's own refresh script started
+// throwing "The number of rows in the range must be at least 1" — this
+// copy is owned directly by the app's own Google account instead of a
+// third party's, same template/gid/columns, verified before swapping.)
+const SHEET_ID = "1tMlXaT945IJTmxfP-jkLSY27ZzdtGGn5eLD1k3nOyPM";
 // This is the sheet's raw unfiltered data tab (all 18 weeks, ~330+ rows) —
 // not the "Week Filter" tab, which only shows whichever single week a
 // dropdown cell is currently set to (shared state we can't control per
